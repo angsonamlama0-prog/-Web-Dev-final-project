@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sonam makes mountain-inspired trekking clothing and gear rooted in Himalayan heritage.">
+  <title>Sonam — Made for the Mountain Within</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Free delivery in Nepal on orders over NPR 8,000 <span>✦</span> Built for the long way up</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sonam home"><span class="brand-mark">S</span><span>SONAM<small> MOUNTAIN GOODS</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#collection">Shop all</a><a href="#story">Our story</a><a href="#values">Our promise</a>
+    </nav>
+    <a class="bag-link" href="#collection" aria-label="Shopping bag">Bag <span id="bag-count">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="Snow-covered Himalayan peaks at sunrise"></div>
+      <div class="hero-content">
+        <p class="eyebrow">HIMALAYAN ROOTS · TRAIL-READY DESIGN</p>
+        <h1>Made for the<br><em>mountain within.</em></h1>
+        <p class="hero-copy">Clothing and carry goods inspired by the people, paths and enduring spirit of the Himalayas.</p>
+        <a class="button button-light" href="#collection">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> FROM THE HILLS. FOR EVERY HORIZON.</div>
+      </div>
+      <div class="hero-index">NEPAL · 27°43′N 85°19′E</div>
+    </section>
+
+    <section class="intro" id="story">
+      <p class="eyebrow">A BRAND WITH A PLACE IN ITS HEART</p>
+      <h2>Inspired by the <em>high places</em><br>we call home.</h2>
+      <p>Sonam is a name carried through mountain communities, and a reminder of the warmth, resilience and generosity found along the trail. We bring that spirit into practical layers and everyday gear—made for changing weather, shared journeys and the next ascent.</p>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE FIRST ASCENT · 2026</p><h2>Find your <em>trail kit.</em></h2></div>
+        <p>Thoughtful essentials for cold starts, steep climbs and the stories you bring back.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter products">
+        <button class="filter-button active" data-filter="all">All gear <span>07</span></button>
+        <button class="filter-button" data-filter="layers">Layers <span>03</span></button>
+        <button class="filter-button" data-filter="footwear">Footwear <span>02</span></button>
+        <button class="filter-button" data-filter="packs">Packs <span>02</span></button>
+        <span class="price-note">PRICES IN NPR</span>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="layers"><div class="product-image"><img src="assets/ridge-shell-jacket.jpg" alt="Charcoal waterproof hooded mountain jacket"><span class="product-tag">ALL-WEATHER</span><button class="quick-add" aria-label="Add Ridge Shell Jacket to bag" data-name="Ridge Shell Jacket">+</button></div><div class="product-info"><div><p class="product-category">OUTER LAYER · UNISEX</p><h3>Ridge Shell Jacket</h3></div><p class="price">NPR 5,900</p></div><p class="product-description">A dependable shell for sudden showers, windy ridgelines and cool mornings.</p></article>
+        <article class="product-card" data-category="layers"><div class="product-image"><img src="assets/cloudline-fleece-hoodie.png" alt="Soft charcoal fleece hoodie"><span class="product-tag">WARM FAVOURITE</span><button class="quick-add" aria-label="Add Cloudline Fleece Hoodie to bag" data-name="Cloudline Fleece Hoodie">+</button></div><div class="product-info"><div><p class="product-category">WARM LAYER · UNISEX</p><h3>Cloudline Fleece Hoodie</h3></div><p class="price">NPR 5,200</p></div><p class="product-description">A soft, easy layer for chilly campsites, slow mornings and the ride home.</p></article>
+        <article class="product-card" data-category="layers"><div class="product-image"><img src="assets/khumbu-pattern-fleece.png" alt="Black and grey patterned fleece pullover"><span class="product-tag">HIGHLAND EDIT</span><button class="quick-add" aria-label="Add Khumbu Pattern Fleece to bag" data-name="Khumbu Pattern Fleece">+</button></div><div class="product-info"><div><p class="product-category">FLEECE · UNISEX</p><h3>Khumbu Pattern Fleece</h3></div><p class="price">NPR 5,600</p></div><p class="product-description">Plush warmth with a graphic nod to the rugged contours of the high country.</p></article>
+        <article class="product-card" data-category="footwear"><div class="product-image"><img src="assets/stonepath-hiking-shoes.png" alt="Tan low-cut hiking shoes with trail-ready soles"><span class="product-tag">TRAIL GRIP</span><button class="quick-add" aria-label="Add Stonepath Hiking Shoes to bag" data-name="Stonepath Hiking Shoes">+</button></div><div class="product-info"><div><p class="product-category">HIKING SHOE · ALL GENDER</p><h3>Stonepath Hiking Shoes</h3></div><p class="price">NPR 8,900</p></div><p class="product-description">A cushioned, grippy companion for rocky day hikes and familiar footpaths.</p></article>
+        <article class="product-card" data-category="footwear"><div class="product-image"><img src="assets/high-pass-boots.png" alt="Dark grey ankle-height trekking boots"><span class="product-tag">LONG-DAY SUPPORT</span><button class="quick-add" aria-label="Add High Pass Trek Boots to bag" data-name="High Pass Trek Boots">+</button></div><div class="product-info"><div><p class="product-category">TREK BOOT · ALL GENDER</p><h3>High Pass Trek Boots</h3></div><p class="price">NPR 9,800</p></div><p class="product-description">Ankle-covering support and a deep tread for rougher trails and longer days.</p></article>
+        <article class="product-card" data-category="packs"><div class="product-image"><img src="assets/expedition-pack.png" alt="Black trekking backpack with multiple pockets and straps"><span class="product-tag">ROOM FOR MORE</span><button class="quick-add" aria-label="Add Yatra Expedition Pack to bag" data-name="Yatra Expedition Pack">+</button></div><div class="product-info"><div><p class="product-category">TREKKING PACK · 55L</p><h3>Yatra Expedition Pack</h3></div><p class="price">NPR 4,900</p></div><p class="product-description">A roomy, organised pack with easy-access pockets for multi-day journeys.</p></article>
+        <article class="product-card" data-category="packs"><div class="product-image"><img src="assets/heritage-canvas-pack.png" alt="Olive canvas backpack with brown leather trim"><span class="product-tag">EVERYDAY CARRY</span><button class="quick-add" aria-label="Add Heritage Canvas Pack to bag" data-name="Heritage Canvas Pack">+</button></div><div class="product-info"><div><p class="product-category">CANVAS PACK · 22L</p><h3>Heritage Canvas Pack</h3></div><p class="price">NPR 4,200</p></div><p class="product-description">A hard-wearing canvas daypack with a timeless look for town and trail.</p></article>
+      </div>
+    </section>
+
+    <section class="values" id="values"><div class="values-inner"><p class="eyebrow">MORE THAN THE MILES</p><h2>Carry a little<br><em>mountain spirit.</em></h2><p>Our designs take cues from the colours, craft and quiet strength of Himalayan life. We honour those roots with considered details and gear meant to be worn, used and passed along on many journeys.</p><a href="#collection" class="text-link">Meet your next favourite layer <span>↗</span></a></div><div class="values-side"><div class="value-item"><span>01</span><div><h3>Rooted in place</h3><p>Inspired by Himalayan landscapes and community traditions.</p></div></div><div class="value-item"><span>02</span><div><h3>Ready for the trail</h3><p>Useful layers and practical details for mountain weather.</p></div></div><div class="value-item"><span>03</span><div><h3>Made to go further</h3><p>Versatile pieces for the journey out and the journey back.</p></div></div></div></section>
+    <section class="closing"><p class="eyebrow">THE TRAIL IS CALLING</p><h2>Go where you feel <em>most alive.</em></h2><a href="#collection" class="button button-dark">Shop Sonam <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="#home"><span class="brand-mark">S</span><span>SONAM<small> MOUNTAIN GOODS</small></span></a><p>Made for the mountain within.</p><span>© 2026 SONAM · NEPAL</span></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
